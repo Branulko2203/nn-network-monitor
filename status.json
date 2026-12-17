@@ -13,7 +13,7 @@
                           "latency":  24,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "BA-Plynarenska",
@@ -28,7 +28,7 @@
                           "latency":  2,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "BB",
@@ -43,7 +43,7 @@
                           "latency":  25,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "KE",
@@ -55,10 +55,10 @@
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  10,
+                          "latency":  9,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "NR",
@@ -73,7 +73,7 @@
                           "latency":  26,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "PO",
@@ -88,22 +88,22 @@
                           "latency":  18,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "PP",
                           "ip":  "87.197.172.132",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  32,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "TN",
@@ -115,10 +115,10 @@
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  31,
+                          "latency":  30,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "TT",
@@ -133,7 +133,7 @@
                           "latency":  24,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Bardejov",
@@ -148,7 +148,7 @@
                           "latency":  31,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Brezno",
@@ -163,7 +163,7 @@
                           "latency":  26,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Humenne",
@@ -178,7 +178,7 @@
                           "latency":  30,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_LiptovskyMikulas",
@@ -190,265 +190,265 @@
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  22,
+                          "latency":  34,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Lucenec",
                           "ip":  "213.160.190.113",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  28,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Michalovce",
                           "ip":  "87.197.161.97",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  29,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Roznava",
                           "ip":  "87.197.122.43",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  26,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Ruzomberok",
                           "ip":  "195.146.158.97",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  9,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_StaraLubovna",
                           "ip":  "87.197.101.11",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  32,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Stropkov",
                           "ip":  "87.197.163.45",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  31,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_SpisskaNovaVes",
                           "ip":  "195.146.154.179",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  10,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Trebisov",
                           "ip":  "188.120.17.45",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  10,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "V_Zvolen",
                           "ip":  "87.197.144.123",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  26,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Cadca",
                           "ip":  "87.197.172.195",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  8,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_DKubin",
                           "ip":  "87.197.172.186",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  30,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_DunajskaStreda",
                           "ip":  "87.197.172.194",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  3,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Komarno",
                           "ip":  "87.197.172.198",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  19,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Levice",
                           "ip":  "195.91.91.55",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  22,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Martin",
                           "ip":  "195.146.151.220",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  27,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_NoveMestoNV",
                           "ip":  "87.197.172.231",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  21,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_NoveZamky",
                           "ip":  "87.197.172.235",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  25,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Piestany",
@@ -463,7 +463,7 @@
                           "latency":  25,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Prievidza",
@@ -475,100 +475,100 @@
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  6,
+                          "latency":  5,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Puchov",
                           "ip":  "87.197.130.143",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  26,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Sala",
                           "ip":  "87.197.174.183",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  24,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Senica",
                           "ip":  "212.5.197.245",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  25,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Skalica",
                           "ip":  "87.197.107.80",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  19,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_Topolcany",
                           "ip":  "212.5.196.49",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  30,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "Z_ZiarNadHronom",
                           "ip":  "62.169.181.89",
                           "status":  "UP",
-                          "monitoringState":  "VERIFYING",
+                          "monitoringState":  "UP",
                           "isConfirmedOffline":  false,
-                          "consecutiveFailures":  1,
+                          "consecutiveFailures":  0,
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  null,
-                          "firstFailureAt":  "2026-12-18 00:24:49",
+                          "latency":  8,
+                          "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       },
                       {
                           "location":  "ZA",
@@ -580,11 +580,11 @@
                           "consecutiveSuccesses":  0,
                           "confirmationThreshold":  3,
                           "recoveryThreshold":  2,
-                          "latency":  8,
+                          "latency":  12,
                           "firstFailureAt":  null,
                           "confirmedOfflineAt":  null,
-                          "lastCheck":  "2026-12-18 00:24:49"
+                          "lastCheck":  "2026-12-18 00:29:49"
                       }
                   ],
-    "generatedAt":  "2026-12-18 00:24:49"
+    "generatedAt":  "2026-12-18 00:29:49"
 }
